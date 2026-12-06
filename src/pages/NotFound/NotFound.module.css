@@ -1,0 +1,53 @@
+.NotFound {
+  padding: 40px 0 80px;
+}
+
+.Card {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 48px 24px;
+  text-align: center;
+  background-color: #f4f5f8;
+  border-radius: 16px;
+}
+
+.Code {
+  display: inline-block;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1;
+  color: #202226;
+  margin-bottom: 16px;
+}
+
+.Card p {
+  color: #757575;
+  margin: 12px 0 28px;
+}
+
+.Actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.PrimaryButton,
+.SecondaryButton {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.PrimaryButton {
+  background-color: #202226;
+  color: #ffffff;
+}
+
+.SecondaryButton {
+  background-color: #ffffff;
+  color: #161616;
+  border: 1px solid #d5d7dd;
+}
