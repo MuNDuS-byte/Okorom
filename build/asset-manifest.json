@@ -1,0 +1,29 @@
+{
+  "files": {
+    "main.css": "/static/css/main.ba280ab7.css",
+    "main.js": "/static/js/main.51850e85.js",
+    "static/media/mapAdaptiveImg.png": "/static/media/mapAdaptiveImg.90b41203ed678d8f34ae.png",
+    "static/media/Rectangle 4969.png": "/static/media/Rectangle 4969.6268069c4541c3863758.png",
+    "static/media/jean-philippe-delberghe-75xPHEQBmvA-unsplash 1.png": "/static/media/jean-philippe-delberghe-75xPHEQBmvA-unsplash 1.7669164292b1c921b17d.png",
+    "static/media/ImgFour.png": "/static/media/ImgFour.31ba6077cfa51ff32a90.png",
+    "static/media/ImgOne.png": "/static/media/ImgOne.9c4ca7fecdc7dd949ff6.png",
+    "static/media/ImgSix.png": "/static/media/ImgSix.b2997c3f5fb9d08e3779.png",
+    "static/media/ImgThree.png": "/static/media/ImgThree.702c9f70e1eaff8fb184.png",
+    "static/media/ImgTwo.png": "/static/media/ImgTwo.c87c3b30cbc72dd14e40.png",
+    "static/media/Станок.png": "/static/media/Станок.b2c8222ccf504deac3a4.png",
+    "static/media/ImgFive.png": "/static/media/ImgFive.1cd6b6620aa7ebde0669.png",
+    "static/media/Cтанок2.png": "/static/media/Cтанок2.2f6df22be6278bd743e9.png",
+    "static/media/АвтаматическийМини.png": "/static/media/АвтаматическийМини.1f83e68364ea1555d002.png",
+    "static/media/Olimp.png": "/static/media/Olimp.08f981b6e4791e16d4ae.png",
+    "static/media/РФ.png": "/static/media/РФ.76755deaef4ea172cfa3.png",
+    "static/media/MKM.png": "/static/media/MKM.cdc55ebcc7fc926890dd.png",
+    "static/media/Settings.svg": "/static/media/Settings.b4e41510a9124ade3e243305713fbf3a.svg",
+    "index.html": "/index.html",
+    "main.ba280ab7.css.map": "/static/css/main.ba280ab7.css.map",
+    "main.51850e85.js.map": "/static/js/main.51850e85.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ba280ab7.css",
+    "static/js/main.51850e85.js"
+  ]
+}
